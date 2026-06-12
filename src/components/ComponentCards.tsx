@@ -21,6 +21,12 @@ const data = [
     image: '/images/ui/features.png',
     link: '/docs/components/features',
   },
+  {
+    id: 4,
+    title: 'Footer',
+    image: '/images/ui/footer.png',
+    link: '/docs/components/footer',
+  },
 ]
 
 const ComponentCards = () => {
@@ -36,7 +42,7 @@ const ComponentCards = () => {
                   height={200}
                   src={item.image}
                   alt={item.title}
-                  className="h-auto w-[150px]"
+                  className="h-auto w-[150px] duration-300 ease-in-out group-hover:scale-110"
                 />
               </div>
               <div className="w-full p-4 text-sm font-medium text-gray-800">
