@@ -10,7 +10,7 @@ interface DotPatternBackgroundProps {
   [key: string]: any
 }
 
-export const DotPatternBackground: React.FC<DotPatternBackgroundProps> = ({
+export const BackgroundDots: React.FC<DotPatternBackgroundProps> = ({
   dotSize = 1.2,
   dotColor = '#a1a1a1',
   backgroundColor = 'transparent',
@@ -45,4 +45,4 @@ export const DotPatternBackground: React.FC<DotPatternBackgroundProps> = ({
   )
 }
 
-export default DotPatternBackground
+export default BackgroundDots
