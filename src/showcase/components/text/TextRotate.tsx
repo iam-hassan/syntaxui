@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 
-const text = ['Syntax UI', 'UI Library', 'Text Flip']
+const text = ['Syntax UI', 'UI Library', 'Text Rotate']
 
 const TextRotate = () => {
   const [index, setIndex] = useState(0)
