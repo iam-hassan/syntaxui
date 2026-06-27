@@ -4,7 +4,6 @@ import SimpleToggle from '@/showcase/components/toggle/SimpleToggle'
 import Image from 'next/image'
 import Link from 'next/link'
 import HeartbeatButton from '../components/button/HeartbeatButton'
-import AnimatedLogoCloud from '../components/logo-cloud/AnimatedLogoCloud'
 import Card from './Card'
 
 const data = [
@@ -14,34 +13,14 @@ const data = [
     link: '/components/button',
   },
   {
-    title: 'Features',
-    image: '/images/ui/features.svg',
-    link: '/components/features',
-  },
-  {
-    title: 'Pricing',
-    image: '/images/ui/pricing.svg',
-    link: '/components/pricing',
-  },
-  {
     title: 'Loaders',
     component: <OrbitingLoader />,
     link: '/components/loaders',
   },
   {
-    title: 'Testimonial',
-    image: '/images/ui/testimonial.svg',
-    link: '/components/testimonial',
-  },
-  {
     title: 'Text',
     component: <TextTicker />,
     link: '/components/text',
-  },
-  {
-    title: 'Footer',
-    image: '/images/ui/footer.svg',
-    link: '/components/footer',
   },
   {
     title: 'Input',
@@ -57,11 +36,6 @@ const data = [
     title: 'Toggle',
     component: <SimpleToggle />,
     link: '/components/toggle',
-  },
-  {
-    title: 'Logo Cloud',
-    component: <AnimatedLogoCloud />,
-    link: '/components/logo-cloud',
   },
 ]
 
