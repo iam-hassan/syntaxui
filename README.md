@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@SyntaxUI](https://github.com/SyntaxUI) in [SyntaxUI/syntaxui](https://github.com/SyntaxUI/syntaxui).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # SyntaxUI
 
 Build faster & Launch sooner with SyntaxUI. Get instant access to pre-built, Tailwind CSS-powered components and animations, featuring Framer Motion-enhanced interactions.
